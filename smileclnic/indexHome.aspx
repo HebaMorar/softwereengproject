@@ -109,5 +109,24 @@
             </div>
         </div>
     </section>
+        <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 
+<script>
+    (function () {
+        emailjs.init("yOsSESl41yM4oGGSP");
+    })();
+
+    function sendEmailJS(name, email, message) {
+        emailjs.send("service_se83itn", "template_ri75smd", {
+            name: name,
+            email: email,
+            message: message
+        })
+            .then(function () {
+                console.log("Email sent!");
+            }, function (error) {
+                console.log("Error:", error);
+            });
+    }
+</script>
 </asp:Content>

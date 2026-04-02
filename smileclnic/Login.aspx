@@ -20,7 +20,7 @@
 
     <div style="margin-top:10px;">
         <a href="Signup.aspx">Don't have an account? Signup</a><br />
-        <a href="ForgotPassword.aspx">Forgot Password?</a>
+        <a href="ResetPassword.aspx">Forgot Password?</a>
     </div>
 
 </div>
